@@ -49,6 +49,12 @@ Based in Atlanta. I write about AI/ML, Python, startups, and occasionally cyclin
 | [gitnoc](https://github.com/wdm0006/gitnoc) | Web UI for git-pandas using nvd3 and Flask |
 | [atlanta-oss](https://github.com/wdm0006/atlanta-oss) | Listing of open source projects in and around Atlanta |
 
+### Apps
+
+| Project | What it does |
+|---------|-------------|
+| [ListDuel](https://listduel.com) | Rank anything with friends by picking between two choices at a time |
+
 ## What I Work With
 
 **Day to day:** Python, Go, SQL, LLMs/RAG, cloud infrastructure
